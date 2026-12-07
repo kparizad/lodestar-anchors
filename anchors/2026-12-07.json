@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-07T02:38:14.324Z",
+  "build": "a23868b8ec77",
+  "signals": {
+    "rows": 26082,
+    "lastId": 26082,
+    "head": "af0df92a71509d0b51bbcb4f570c75e4211acaeac845e2d4089a72e9a54def61"
+  },
+  "weekly": {
+    "rows": 15,
+    "lastId": 15,
+    "head": "673ad6ec90be9628e41be19ac8a8a960da049c8d7e4e1fb4410a7f10981eb72a"
+  }
+}
